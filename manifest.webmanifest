@@ -1,0 +1,29 @@
+{
+ "name": "Carbon Monoxide & Gas Appliance Safety Record - Free Taster",
+ "short_name": "Gas & CO Check",
+ "id": "/gc8352SC/",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#F7FAFD",
+ "theme_color": "#16243F",
+ "description": "8 real gas and carbon monoxide checks for home buyers or home owners: CO alarms, appliance warning signs, servicing and safe habits. Free, 5 minutes, no signup - from The Snag Tag.",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
